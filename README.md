@@ -54,11 +54,10 @@ iv) Perform face detection with label in real-time video from webcam.
 - Step 5: Exit loop and close windows when ESC key (key code 27) is pressed  
 - Step 6: Release video capture and destroy all OpenCV windows
 
-### Developed by
+## Developed by
 
-**Name : Tamil Pavalan M**
-
-**Reg. No : 212223110058**
+### Name: Sasinthara S   
+### Reg. No: 212223110045
 
 ### Program
 ```
@@ -66,7 +65,7 @@ import cv2
 import numpy as np
 import matplotlib.pyplot as plt
 # Step 1: Read the image and convert the image into RGB
-image = cv2.imread('img2.jpg')  # Replace with your image path
+image = cv2.imread('myimg.jpg')  # Replace with your image path
 image_rgb = cv2.cvtColor(image, cv2.COLOR_BGR2RGB)
 # Step 2: Display the original image
 plt.imshow(image_rgb)
@@ -97,7 +96,7 @@ import cv2
 import numpy as np
 import matplotlib.pyplot as plt
 # Step 1: Read the image and convert it to RGB for displaying
-image = cv2.imread('handwritten.png')  # Replace with your actual image file path
+image = cv2.imread('wrt.jpeg')  # Replace with your actual image file path
 image_rgb = cv2.cvtColor(image, cv2.COLOR_BGR2RGB)  # Convert BGR to RGB
 # Original Image
 plt.imshow(image_rgb)
@@ -144,7 +143,7 @@ class_labels = {0: 'background', 1: 'aeroplane', 2: 'bicycle', 3: 'bird', 4: 'bo
                 12: 'dog', 13: 'horse', 14: 'motorbike', 15: 'person', 16: 'pottedplant', 17: 'sheep',
                 18: 'sofa', 19: 'train', 20: 'tvmonitor'}
 # Step 5: Read the image
-image = cv2.imread('barca.jpg')  # Replace with your image path
+image = cv2.imread('img.jpeg')  # Replace with your image path
 (h, w) = image.shape[:2]
 # Convert image to RGB for displaying with Matplotlib
 image_rgb = cv2.cvtColor(image, cv2.COLOR_BGR2RGB)
@@ -176,21 +175,21 @@ plt.show()
 
 ### ROI Segmentation
 
-<img width="472" height="434" alt="download" src="https://github.com/user-attachments/assets/4e2ce0bc-a465-4606-9c87-cbc0c29d72b7" />
+<img width="345" height="434" alt="download" src="https://github.com/user-attachments/assets/d77dace1-da3d-4928-8eb4-cb0e9cfa36b0" />
 
-<img width="412" height="410" alt="download" src="https://github.com/user-attachments/assets/7415ce82-da2c-44f7-9590-9eab0bd7c800" />
+<img width="308" height="410" alt="download" src="https://github.com/user-attachments/assets/4d58dd78-110b-4d84-8cd5-497ae8f67185" />
 
 ### Handwriting Detection in an Image
 
-<img width="516" height="389" alt="download" src="https://github.com/user-attachments/assets/ac7dc03f-55d1-46c7-9a20-a806a76482bc" />
+<img width="258" height="410" alt="download" src="https://github.com/user-attachments/assets/a47e2a94-0ca0-40a7-818d-d9d209d84bb9" />
 
-<img width="516" height="389" alt="download" src="https://github.com/user-attachments/assets/db37b6a3-081b-416e-ac20-5131ef602c6c" />
+<img width="258" height="410" alt="download" src="https://github.com/user-attachments/assets/1b2403e9-e4c5-4274-8e37-f8e502858923" />
 
-<img width="516" height="389" alt="download" src="https://github.com/user-attachments/assets/5312f8a3-e164-4088-97f0-90821c2f6f36" />
+<img width="258" height="410" alt="download" src="https://github.com/user-attachments/assets/71ec6497-1f73-4f7d-a347-0bc40d6fd085" />
 
 ### Object Detection
 
-<img width="516" height="371" alt="download" src="https://github.com/user-attachments/assets/e105eb9c-ff69-41f4-83fa-3960500bfc84" />
+<img width="516" height="320" alt="download" src="https://github.com/user-attachments/assets/09b8ca22-fb78-4604-91ef-19e4e2bb31ee" />
 
 
 ### Result :
